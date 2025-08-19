@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risen Light Affiliate Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        .hidden { display: none; }
+        .active-nav {
+            background-color: rgba(255,255,255,0.2);
+            border-radius: 0.5rem;
+        }
+        .rank-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .progress-bar {
+            background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+            height: 8px;
+            border-radius: 4px;
+            transition: width 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class="gradient-bg text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold">RISEN LIGHT</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#" onclick="showPage('home')" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors">Home</a>
+                        <a href="#" onclick="showPage('about')" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors">About</a>
+                        <a href="#" onclick="showPage('product')" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors">Product</a>
+                        <a href="#" onclick="showPage('login')" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors" id="loginNav">Login</a>
+                        <a href="#" onclick="showPage('signup')" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors" id="signupNav">Signup</a>
+                        <a href="#" onclick="logout()" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors hidden" id="logoutNav">Logout</a>
+                        <a href="#" onclick="showDashboard()" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:bg-opacity-20 transition-colors hidden" id="dashboardNav">Dashboard</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button onclick="toggleMobileMenu()" class="text-white hover:text-gray-300">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobileMenu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" onclick="showPage('home')" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20">Home</a>
+                <a href="#" onclick="showPage('about')" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20">About</a>
+                <a href="#" onclick="showPage('product')" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20">Product</a>
+                <a href="#" onclick="showPage('login')" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20" id="loginNavMobile">Login</a>
+                <a href="#" onclick="showPage('signup')" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20" id="signupNavMobile">Signup</a>
+                <a href="#" onclick="logout()" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20 hidden" id="logoutNavMobile">Logout</a>
+                <a href="#" onclick="showDashboard()" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white hover:bg-opacity-20 hidden" id="dashboardNavMobile">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="homePage" class="page">
+        <div class="gradient-bg text-white py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">RISEN LIGHT</h1>
+                <h2 class="text-2xl md:text-3xl font-semibold mb-4">AFFILIATE MARKETING</h2>
+                <p class="text-xl mb-8 max-w-3xl mx-auto">Join our exclusive affiliate program and start earning commissions by promoting our premium educational products across Liberia and Gambia.</p>
+                <button onclick="showPage('about')" class="btn-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:shadow-lg transition-all duration-300">
+                    Learn More
+                </button>
+            </div>
+        </div>
+        
+        <div class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Rank System Preview -->
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Affiliate Rank System</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="text-center p-6 card-shadow rounded-lg bg-gradient-to-br from-gray-50 to-gray-100">
+                            <div class="w-16 h-16 bg-gray-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                                🌱
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2 text-gray-700">Starter</h3>
+                            <p class="text-gray-600 mb-4">New affiliate starting their journey</p>
+                            <div class="text-sm text-gray-500">
+                                <p>Requirements: Get activated</p>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center p-6 card-shadow rounded-lg bg-gradient-to-br from-blue-50 to-blue-100">
+                            <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                                🏗️
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2 text-blue-700">Builder</h3>
+                            <p class="text-gray-600 mb-4">Growing network and building success</p>
+                            <div class="text-sm text-gray-500">
+                                <p>Requirements: 5+ active referrals</p>
+                                <p>5,000+ earnings</p>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center p-6 card-shadow rounded-lg bg-gradient-to-br from-purple-50 to-purple-100">
+                            <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                                👑
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2 text-purple-700">Leader</h3>
+                            <p class="text-gray-600 mb-4">Elite affiliate with strong leadership</p>
+                            <div class="text-sm text-gray-500">
+                                <p>Requirements: 15+ active referrals</p>
+                                <p>20,000+ earnings</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center p-6 card-shadow rounded-lg">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Earn Commissions</h3>
+                        <p class="text-gray-600">Generate income through our multi-level affiliate system with competitive commission rates.</p>
+                    </div>
+                    
+                    <div class="text-center p-6 card-shadow rounded-lg">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Build Your Network</h3>
+                        <p class="text-gray-600">Recruit affiliates and earn from their sales through our 3-level downline system.</p>
+                    </div>
+                    
+                    <div class="text-center p-6 card-shadow rounded-lg">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Premium Products</h3>
+                        <p class="text-gray-600">Promote high-quality educational products that provide real value to students.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page -->
+    <div id="aboutPage" class="page hidden">
+        <div class="py-16 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold text-gray-900 mb-4">About Risen Light Affiliate Marketing</h1>
+                    <div class="w-24 h-1 bg-purple-600 mx-auto"></div>
+                </div>
+                
+                <div class="prose prose-lg max-w-none">
+                    <div class="bg-gradient-to-r from-purple-50 to-blue-50 p-8 rounded-lg mb-8">
+                        <h2 class="text-2xl font-semibold text-gray-900 mb-4">Our Mission</h2>
+                        <p class="text-gray-700 leading-relaxed">
+                            Risen Light Affiliate Marketing is a revolutionary platform designed to empower individuals across Liberia and Gambia to build sustainable income streams while promoting premium educational products. We believe in the power of education to transform lives and communities.
+                        </p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-3">Our First Product</h3>
+                            <div class="bg-purple-100 p-4 rounded-lg mb-4">
+                                <h4 class="font-semibold text-purple-800">Risen Light Student Success Pack</h4>
+                                <div class="mt-2">
+                                    <p class="text-purple-700">🇱🇷 Liberia: <span class="font-bold">1,000 LRD</span></p>
+                                    <p class="text-purple-700">🇬🇲 Gambia: <span class="font-bold">400 GMD</span></p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">A comprehensive educational package designed to help students achieve academic excellence through proven study methods, time management techniques, and success strategies.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-3">How It Works</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-start">
+                                    <span class="bg-purple-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">1</span>
+                                    <p class="text-gray-600">Sign up as an affiliate</p>
+                                </div>
+                                <div class="flex items-start">
+                                    <span class="bg-purple-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">2</span>
+                                    <p class="text-gray-600">Purchase the Student Success Pack</p>
+                                </div>
+                                <div class="flex items-start">
+                                    <span class="bg-purple-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">3</span>
+                                    <p class="text-gray-600">Get activated to start earning</p>
+                                </div>
+                                <div class="flex items-start">
+                                    <span class="bg-purple-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">4</span>
+                                    <p class="text-gray-600">Share your referral link and earn commissions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-red-50 border-l-4 border-red-400 p-6 mb-8">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-5 w-5 text-red-400" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-sm font-medium text-red-800">Important Requirement</h3>
+                                <div class="mt-2 text-sm text-red-700">
+                                    <p><strong>Only affiliates who purchase the Risen Light Student Success Pack can start earning commissions.</strong> This ensures that all our affiliates have firsthand experience with our products and can provide authentic recommendations to their network.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button onclick="showPage('signup')" class="btn-primary text-white px-8 py-3 rounded-lg text-lg font-semibold mr-4">
+                            Join Now
+                        </button>
+                        <button onclick="showPage('product')" class="bg-gray-200 text-gray-800 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-300 transition-colors">
+                            View Product
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Page -->
+    <div id="productPage" class="page hidden">
+        <div class="py-16 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold text-gray-900 mb-4">Risen Light Student Success Pack</h1>
+                    <div class="w-24 h-1 bg-purple-600 mx-auto"></div>
+                </div>
+                
+                <div class="bg-gradient-to-r from-purple-50 to-blue-50 rounded-lg p-8 mb-8">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h2 class="text-2xl font-semibold text-gray-900 mb-4">Transform Your Academic Journey</h2>
+                            <p class="text-gray-700 mb-6">Our comprehensive Student Success Pack includes proven strategies, study guides, and tools that have helped thousands of students achieve academic excellence.</p>
+                            
+                            <div class="space-y-3 mb-6">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Comprehensive Study Guides</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Time Management Techniques</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Exam Preparation Strategies</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Success Mindset Training</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Digital Resources & Tools</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="bg-white p-6 rounded-lg card-shadow">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-4">Pricing</h3>
+                                <div class="space-y-3 mb-6">
+                                    <div class="flex justify-between items-center p-3 bg-purple-50 rounded-lg">
+                                        <span class="font-medium">🇱🇷 Liberia</span>
+                                        <span class="text-2xl font-bold text-purple-600">1,000 LRD</span>
+                                    </div>
+                                    <div class="flex justify-between items-center p-3 bg-purple-50 rounded-lg">
+                                        <span class="font-medium">🇬🇲 Gambia</span>
+                                        <span class="text-2xl font-bold text-purple-600">400 GMD</span>
+                                    </div>
+                                </div>
+                                
+                                <div id="productRequestSection">
+                                    <button onclick="requestProduct()" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold w-full mb-4">
+                                        Request Product
+                                    </button>
+                                    <p class="text-sm text-gray-600">Click to request this product. Admin will review and confirm your purchase.</p>
+                                </div>
+                                
+                                <div id="loginPrompt" class="hidden">
+                                    <p class="text-gray-600 mb-4">Please log in to request this product</p>
+                                    <button onclick="showPage('login')" class="bg-gray-200 text-gray-800 px-6 py-3 rounded-lg font-semibold w-full hover:bg-gray-300 transition-colors">
+                                        Login
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-6">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Purchase Process</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <p>After requesting the product, our admin team will contact you with payment instructions. Once payment is confirmed, you'll be activated to start earning commissions as an affiliate.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Page -->
+    <div id="signupPage" class="page hidden">
+        <div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-md w-full space-y-8">
+                <div>
+                    <h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900">Create your account</h2>
+                    <p class="mt-2 text-center text-sm text-gray-600">
+                        Join Risen Light Affiliate Marketing
+                    </p>
+                </div>
+                <form class="mt-8 space-y-6" onsubmit="signup(event)">
+                    <div class="space-y-4">
+                        <div>
+                            <label for="signup-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input id="signup-name" name="name" type="text" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Enter your full name">
+                        </div>
+                        <div>
+                            <label for="signup-email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <input id="signup-email" name="email" type="email" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Enter your email">
+                        </div>
+                        <div>
+                            <label for="signup-phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                            <input id="signup-phone" name="phone" type="tel" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Enter your phone number">
+                        </div>
+                        <div>
+                            <label for="signup-country" class="block text-sm font-medium text-gray-700">Country</label>
+                            <select id="signup-country" name="country" required class="mt-1 block w-full px-3 py-2 border border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500 sm:text-sm">
+                                <option value="">Select your country</option>
+                                <option value="Liberia">🇱🇷 Liberia</option>
+                                <option value="Gambia">🇬🇲 Gambia</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="signup-password" class="block text-sm font-medium text-gray-700">Password</label>
+                            <input id="signup-password" name="password" type="password" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Create a password">
+                        </div>
+                        <div>
+                            <label for="signup-confirm-password" class="block text-sm font-medium text-gray-700">Confirm Password</label>
+                            <input id="signup-confirm-password" name="confirmPassword" type="password" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Confirm your password">
+                        </div>
+                        <div>
+                            <label for="signup-referral" class="block text-sm font-medium text-gray-700">Referral Code (Optional)</label>
+                            <input id="signup-referral" name="referralCode" type="text" class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Enter referral code if you have one">
+                        </div>
+                    </div>
+
+                    <div>
+                        <button type="submit" class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white btn-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
+                            Create Account
+                        </button>
+                    </div>
+                    
+                    <div class="text-center">
+                        <p class="text-sm text-gray-600">
+                            Already have an account? 
+                            <a href="#" onclick="showPage('login')" class="font-medium text-purple-600 hover:text-purple-500">Sign in</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Page -->
+    <div id="loginPage" class="page hidden">
+        <div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-md w-full space-y-8">
+                <div>
+                    <h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900">Sign in to your account</h2>
+                    <p class="mt-2 text-center text-sm text-gray-600">
+                        Access your Risen Light dashboard
+                    </p>
+                </div>
+                <form class="mt-8 space-y-6" onsubmit="login(event)">
+                    <div class="space-y-4">
+                        <div>
+                            <label for="login-email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <input id="login-email" name="email" type="email" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Enter your email">
+                        </div>
+                        <div>
+                            <label for="login-password" class="block text-sm font-medium text-gray-700">Password</label>
+                            <input id="login-password" name="password" type="password" required class="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-md focus:outline-none focus:ring-purple-500 focus:border-purple-500 focus:z-10 sm:text-sm" placeholder="Enter your password">
+                        </div>
+                    </div>
+
+                    <div>
+                        <button type="submit" class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white btn-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
+                            Sign In
+                        </button>
+                    </div>
+                    
+                    <div class="text-center">
+                        <p class="text-sm text-gray-600">
+                            Don't have an account? 
+                            <a href="#" onclick="showPage('signup')" class="font-medium text-purple-600 hover:text-purple-500">Sign up</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Affiliate Dashboard -->
+    <div id="dashboardPage" class="page hidden">
+        <div class="py-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-8">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h1 class="text-3xl font-bold text-gray-900">Affiliate Dashboard</h1>
+                            <p class="mt-2 text-gray-600">Welcome back! Here's your affiliate overview.</p>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <button onclick="toggleAffiliateChat()" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition-colors flex items-center">
+                                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-3.582 8-8 8a9.863 9.863 0 01-4.255-.949L5 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 3.582-8 8-8s8 3.582 8 8z"></path>
+                                </svg>
+                                Chat with Admin
+                                <span id="affiliateUnreadBadge" class="ml-2 bg-red-500 text-white text-xs rounded-full px-2 py-1 hidden">0</span>
+                            </button>
+                            <div id="userRankBadge" class="hidden">
+                                <!-- Rank badge will be inserted here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Purchase Required Message -->
+                <div id="purchaseRequiredMessage" class="bg-yellow-50 border-l-4 border-yellow-400 p-6 mb-8 hidden">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Purchase Required</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <p><strong>You must purchase the Risen Light Student Success Pack before you can earn commissions.</strong></p>
+                                <button onclick="showPage('product')" class="mt-2 bg-yellow-200 text-yellow-800 px-4 py-2 rounded-md text-sm font-medium hover:bg-yellow-300 transition-colors">
+                                    View Product
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dashboard Content -->
+                <div id="dashboardContent" class="hidden">
+                    <!-- Rank Progress Section -->
+                    <div id="rankProgressSection" class="bg-white shadow rounded-lg p-6 mb-8">
+                        <h3 class="text-lg font-medium text-gray-900 mb-4">Rank Progress</h3>
+                        <div id="rankProgressContent">
+                            <!-- Progress content will be inserted here -->
+                        </div>
+                    </div>
+
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                        <div class="bg-white overflow-hidden shadow rounded-lg">
+                            <div class="p-5">
+                                <div class="flex items-center">
+                                    <div class="flex-shrink-0">
+                                        <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="ml-5 w-0 flex-1">
+                                        <dl>
+                                            <dt class="text-sm font-medium text-gray-500 truncate">Total Earnings</dt>
+                                            <dd class="text-lg font-medium text-gray-900" id="totalEarnings">0</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white overflow-hidden shadow rounded-lg">
+                            <div class="p-5">
+                                <div class="flex items-center">
+                                    <div class="flex-shrink-0">
+                                        <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="ml-5 w-0 flex-1">
+                                        <dl>
+                                            <dt class="text-sm font-medium text-gray-500 truncate">Total Referrals</dt>
+                                            <dd class="text-lg font-medium text-gray-900" id="totalReferrals">0</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white overflow-hidden shadow rounded-lg">
+                            <div class="p-5">
+                                <div class="flex items-center">
+                                    <div class="flex-shrink-0">
+                                        <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="ml-5 w-0 flex-1">
+                                        <dl>
+                                            <dt class="text-sm font-medium text-gray-500 truncate">Active Downlines</dt>
+                                            <dd class="text-lg font-medium text-gray-900" id="activeDownlines">0</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white overflow-hidden shadow rounded-lg">
+                            <div class="p-5">
+                                <div class="flex items-center">
+                                    <div class="flex-shrink-0">
+                                        <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="ml-5 w-0 flex-1">
+                                        <dl>
+                                            <dt class="text-sm font-medium text-gray-500 truncate">Wallet Balance</dt>
+                                            <dd class="text-lg font-medium text-gray-900" id="walletBalance">0</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Referral Link Section -->
+                    <div class="bg-white shadow rounded-lg p-6 mb-8">
+                        <h3 class="text-lg font-medium text-gray-900 mb-4">Your Referral Link</h3>
+                        <div class="flex items-center space-x-4">
+                            <input type="text" id="referralLink" readonly class="flex-1 px-3 py-2 border border-gray-300 rounded-md bg-gray-50 text-sm" value="">
+                            <button onclick="copyReferralLink()" class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-purple-700 transition-colors">
+                                Copy Link
+                            </button>
+                        </div>
+                        <p class="mt-2 text-sm text-gray-600">Share this link to earn commissions from new signups.</p>
+                    </div>
+
+                    <!-- Downline Structure -->
+                    <div class="bg-white shadow rounded-lg p-6 mb-8">
+                        <h3 class="text-lg font-medium text-gray-900 mb-4">Your Downline Structure</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-medium text-gray-700">Level 1 (Direct Referrals)</h4>
+                                <div id="level1Downlines" class="mt-2 text-sm text-gray-600">No referrals yet</div>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-700">Level 2</h4>
+                                <div id="level2Downlines" class="mt-2 text-sm text-gray-600">No referrals yet</div>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-700">Level 3</h4>
+                                <div id="level3Downlines" class="mt-2 text-sm text-gray-600">No referrals yet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Withdrawal Section -->
+                    <div class="bg-white shadow rounded-lg p-6">
+                        <h3 class="text-lg font-medium text-gray-900 mb-4">Request Withdrawal</h3>
+                        <div class="flex items-center space-x-4">
+                            <input type="number" id="withdrawalAmount" placeholder="Enter amount" class="flex-1 px-3 py-2 border border-gray-300 rounded-md text-sm">
+                            <button onclick="requestWithdrawal()" class="bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-green-700 transition-colors">
+                                Request Withdrawal
+                            </button>
+                        </div>
+                        <p class="mt-2 text-sm text-gray-600">Minimum withdrawal amount varies by country.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDashboardPage" class="page hidden">
+        <div class="py-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-8">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h1 class="text-3xl font-bold text-gray-900">Admin Dashboard</h1>
+                            <p class="mt-2 text-gray-600">Manage your affiliate platform.</p>
+                        </div>
+                        <button onclick="toggleAdminChat()" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition-colors flex items-center">
+                            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-3.582 8-8 8a9.863 9.863 0 01-4.255-.949L5 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 3.582-8 8-8s8 3.582 8 8z"></path>
+                            </svg>
+                            Messages
+                            <span id="adminUnreadBadge" class="ml-2 bg-red-500 text-white text-xs rounded-full px-2 py-1 hidden">0</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Admin Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-white overflow-hidden shadow rounded-lg">
+                        <div class="p-5">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dl>
+                                        <dt class="text-sm font-medium text-gray-500 truncate">Total Users</dt>
+                                        <dd class="text-lg font-medium text-gray-900" id="adminTotalUsers">0</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white overflow-hidden shadow rounded-lg">
+                        <div class="p-5">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                                    </svg>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dl>
+                                        <dt class="text-sm font-medium text-gray-500 truncate">Total Sales</dt>
+                                        <dd class="text-lg font-medium text-gray-900" id="adminTotalSales">0</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white overflow-hidden shadow rounded-lg">
+                        <div class="p-5">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dl>
+                                        <dt class="text-sm font-medium text-gray-500 truncate">Pending Requests</dt>
+                                        <dd class="text-lg font-medium text-gray-900" id="adminPendingRequests">0</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white overflow-hidden shadow rounded-lg">
+                        <div class="p-5">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+                                    </svg>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dl>
+                                        <dt class="text-sm font-medium text-gray-500 truncate">Pending Withdrawals</dt>
+                                        <dd class="text-lg font-medium text-gray-900" id="adminPendingWithdrawals">0</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Requests -->
+                <div class="bg-white shadow rounded-lg p-6 mb-8">
+                    <h3 class="text-lg font-medium text-gray-900 mb-4">Product Purchase Requests</h3>
+                    <div id="productRequests" class="space-y-4">
+                        <p class="text-gray-500">No pending requests</p>
+                    </div>
+                </div>
+
+                <!-- User Management -->
+                <div class="bg-white shadow rounded-lg p-6 mb-8">
+                    <h3 class="text-lg font-medium text-gray-900 mb-4">User Management</h3>
+                    <div id="userList" class="space-y-4">
+                        <p class="text-gray-500">No users registered</p>
+                    </div>
+                </div>
+
+                <!-- Withdrawal Requests -->
+                <div class="bg-white shadow rounded-lg p-6">
+                    <h3 class="text-lg font-medium text-gray-900 mb-4">Withdrawal Requests</h3>
+                    <div id="withdrawalRequests" class="space-y-4">
+                        <p class="text-gray-500">No withdrawal requests</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success/Error Messages -->
+    <div id="messageContainer" class="fixed top-4 right-4 z-50"></div>
+
+    <!-- Admin Chat Interface -->
+    <div id="adminChatInterface" class="fixed bottom-4 right-4 w-96 bg-white shadow-2xl rounded-lg border hidden z-50">
+        <div class="bg-blue-600 text-white p-4 rounded-t-lg flex justify-between items-center">
+            <h3 class="font-semibold">Messages</h3>
+            <button onclick="toggleAdminChat()" class="text-white hover:text-gray-200">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Chat User List -->
+        <div class="border-b">
+            <div class="p-3">
+                <input type="text" id="adminChatSearch" placeholder="Search users..." class="w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div id="adminChatUserList" class="max-h-40 overflow-y-auto">
+                <!-- User list will be populated here -->
+            </div>
+        </div>
+        
+        <!-- Chat Messages -->
+        <div id="adminChatMessages" class="h-80 overflow-y-auto p-4 bg-gray-50">
+            <div class="text-center text-gray-500 text-sm">Select a user to start chatting</div>
+        </div>
+        
+        <!-- Chat Input -->
+        <div id="adminChatInput" class="p-4 border-t hidden">
+            <div class="flex space-x-2">
+                <input type="text" id="adminMessageInput" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" onkeypress="handleAdminChatKeyPress(event)">
+                <button onclick="sendAdminMessage()" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition-colors">
+                    Send
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Affiliate Chat Interface -->
+    <div id="affiliateChatInterface" class="fixed bottom-4 right-4 w-96 bg-white shadow-2xl rounded-lg border hidden z-50">
+        <div class="bg-blue-600 text-white p-4 rounded-t-lg flex justify-between items-center">
+            <h3 class="font-semibold">Chat with Admin</h3>
+            <button onclick="toggleAffiliateChat()" class="text-white hover:text-gray-200">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Chat Messages -->
+        <div id="affiliateChatMessages" class="h-80 overflow-y-auto p-4 bg-gray-50">
+            <!-- Messages will be populated here -->
+        </div>
+        
+        <!-- Chat Input -->
+        <div class="p-4 border-t">
+            <div class="flex space-x-2">
+                <input type="text" id="affiliateMessageInput" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" onkeypress="handleAffiliateChatKeyPress(event)">
+                <button onclick="sendAffiliateMessage()" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition-colors">
+                    Send
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Application State
+        let currentUser = null;
+        let users = JSON.parse(localStorage.getItem('risenLightUsers') || '[]');
+        let productRequests = JSON.parse(localStorage.getItem('risenLightProductRequests') || '[]');
+        let withdrawalRequests = JSON.parse(localStorage.getItem('risenLightWithdrawalRequests') || '[]');
+        
+        // Chat System State
+        let chatMessages = JSON.parse(localStorage.getItem('risenLightChatMessages') || '[]');
+        let currentChatUser = null;
+        let chatUpdateInterval = null;
+        let lastMessageCheck = Date.now();
+
+        // Rank system configuration
+        const ranks = {
+            starter: { 
+                name: 'Starter', 
+                minReferrals: 0, 
+                minEarnings: 0, 
+                color: 'bg-gray-500', 
+                icon: '🌱', 
+                description: 'New affiliate starting their journey' 
+            },
+            builder: { 
+                name: 'Builder', 
+                minReferrals: 5, 
+                minEarnings: 5000, 
+                color: 'bg-blue-500', 
+                icon: '🏗️', 
+                description: 'Growing network and building success' 
+            },
+            leader: { 
+                name: 'Leader', 
+                minReferrals: 15, 
+                minEarnings: 20000, 
+                color: 'bg-purple-500', 
+                icon: '👑', 
+                description: 'Elite affiliate with strong leadership' 
+            }
+        };
+
+        // Function to calculate user rank
+        function calculateUserRank(user) {
+            if (!user.isActivated) return 'starter';
+            
+            const activeReferrals = user.referrals ? user.referrals.filter(refId => {
+                const referredUser = users.find(u => u.id === refId);
+                return referredUser && referredUser.isActivated;
+            }).length : 0;
+            
+            const earnings = user.earnings || 0;
+            
+            if (activeReferrals >= ranks.leader.minReferrals && earnings >= ranks.leader.minEarnings) {
+                return 'leader';
+            } else if (activeReferrals >= ranks.builder.minReferrals && earnings >= ranks.builder.minEarnings) {
+                return 'builder';
+            } else {
+                return 'starter';
+            }
+        }
+
+        // Function to get rank info
+        function getRankInfo(rankKey) {
+            return ranks[rankKey] || ranks.starter;
+        }
+
+        // Function to get next rank info
+        function getNextRankInfo(currentRank) {
+            if (currentRank === 'starter') return ranks.builder;
+            if (currentRank === 'builder') return ranks.leader;
+            return null; // Already at highest rank
+        }
+
+        // Function to calculate progress to next rank
+        function calculateRankProgress(user) {
+            const currentRank = calculateUserRank(user);
+            const nextRank = getNextRankInfo(currentRank);
+            
+            if (!nextRank) return { isMaxRank: true };
+            
+            const activeReferrals = user.referrals ? user.referrals.filter(refId => {
+                const referredUser = users.find(u => u.id === refId);
+                return referredUser && referredUser.isActivated;
+            }).length : 0;
+            
+            const earnings = user.earnings || 0;
+            
+            const referralProgress = Math.min((activeReferrals / nextRank.minReferrals) * 100, 100);
+            const earningsProgress = Math.min((earnings / nextRank.minEarnings) * 100, 100);
+            
+            return {
+                isMaxRank: false,
+                currentRank,
+                nextRank,
+                activeReferrals,
+                earnings,
+                referralProgress,
+                earningsProgress,
+                overallProgress: Math.min((referralProgress + earningsProgress) / 2, 100)
+            };
+        }
+
+        // Initialize admin user if not exists
+        if (!users.find(u => u.email === 'admin@risenlightaffiliate.com')) {
+            users.push({
+                id: 'admin-001',
+                name: 'Admin User',
+                email: 'admin@risenlightaffiliate.com',
+                phone: '+1234567890',
+                country: 'Liberia',
+                password: 'admin123',
+                role: 'admin',
+                isActivated: true,
+                referralCode: 'ADMIN001',
+                sponsor: null,
+                earnings: 0,
+                referrals: [],
+                createdAt: new Date().toISOString()
+            });
+            localStorage.setItem('risenLightUsers', JSON.stringify(users));
+        }
+
+        // Check if user is logged in on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedUser = localStorage.getItem('risenLightCurrentUser');
+            if (savedUser) {
+                currentUser = JSON.parse(savedUser);
+                updateNavigationWithChat();
+                updateDashboard();
+            }
+            
+            // Check for referral code in URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const referralCode = urlParams.get('ref');
+            if (referralCode) {
+                document.getElementById('signup-referral').value = referralCode;
+                showPage('signup');
+            }
+            
+            updateProductRequestSection();
+        });
+
+        // Navigation Functions
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.add('hidden');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId + 'Page').classList.remove('hidden');
+            
+            // Update navigation active state
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active-nav');
+            });
+            
+            // Close mobile menu
+            document.getElementById('mobileMenu').classList.add('hidden');
+            
+            // Update dashboard content if showing dashboard
+            if (pageId === 'dashboard' || pageId === 'adminDashboard') {
+                updateDashboard();
+            }
+        }
+
+        function showDashboard() {
+            if (currentUser) {
+                if (currentUser.role === 'admin') {
+                    showPage('adminDashboard');
+                } else {
+                    showPage('dashboard');
+                }
+            }
+        }
+
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        function updateNavigation() {
+            const loginNav = document.getElementById('loginNav');
+            const signupNav = document.getElementById('signupNav');
+            const logoutNav = document.getElementById('logoutNav');
+            const dashboardNav = document.getElementById('dashboardNav');
+            
+            const loginNavMobile = document.getElementById('loginNavMobile');
+            const signupNavMobile = document.getElementById('signupNavMobile');
+            const logoutNavMobile = document.getElementById('logoutNavMobile');
+            const dashboardNavMobile = document.getElementById('dashboardNavMobile');
+
+            if (currentUser) {
+                loginNav.classList.add('hidden');
+                signupNav.classList.add('hidden');
+                logoutNav.classList.remove('hidden');
+                dashboardNav.classList.remove('hidden');
+                
+                loginNavMobile.classList.add('hidden');
+                signupNavMobile.classList.add('hidden');
+                logoutNavMobile.classList.remove('hidden');
+                dashboardNavMobile.classList.remove('hidden');
+            } else {
+                loginNav.classList.remove('hidden');
+                signupNav.classList.remove('hidden');
+                logoutNav.classList.add('hidden');
+                dashboardNav.classList.add('hidden');
+                
+                loginNavMobile.classList.remove('hidden');
+                signupNavMobile.classList.remove('hidden');
+                logoutNavMobile.classList.add('hidden');
+                dashboardNavMobile.classList.add('hidden');
+            }
+        }
+
+        // Authentication Functions
+        function signup(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const userData = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                country: formData.get('country'),
+                password: formData.get('password'),
+                confirmPassword: formData.get('confirmPassword'),
+                referralCode: formData.get('referralCode')
+            };
+
+            // Validation
+            if (userData.password !== userData.confirmPassword) {
+                showMessage('Passwords do not match', 'error');
+                return;
+            }
+
+            if (users.find(u => u.email === userData.email)) {
+                showMessage('Email already exists', 'error');
+                return;
+            }
+
+            // Find sponsor if referral code provided
+            let sponsor = null;
+            if (userData.referralCode) {
+                sponsor = users.find(u => u.referralCode === userData.referralCode);
+                if (!sponsor) {
+                    showMessage('Invalid referral code', 'error');
+                    return;
+                }
+            }
+
+            // Create new user
+            const newUser = {
+                id: 'user-' + Date.now(),
+                name: userData.name,
+                email: userData.email,
+                phone: userData.phone,
+                country: userData.country,
+                password: userData.password,
+                role: 'affiliate',
+                isActivated: false,
+                referralCode: generateReferralCode(),
+                sponsor: sponsor ? sponsor.id : null,
+                earnings: 0,
+                referrals: [],
+                createdAt: new Date().toISOString()
+            };
+
+            users.push(newUser);
+            
+            // Add to sponsor's referrals
+            if (sponsor) {
+                sponsor.referrals.push(newUser.id);
+            }
+            
+            localStorage.setItem('risenLightUsers', JSON.stringify(users));
+            
+            showMessage('Account created successfully! Please log in.', 'success');
+            showPage('login');
+        }
+
+        function login(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const email = formData.get('email');
+            const password = formData.get('password');
+
+            const user = users.find(u => u.email === email && u.password === password);
+            
+            if (user) {
+                currentUser = user;
+                localStorage.setItem('risenLightCurrentUser', JSON.stringify(currentUser));
+                updateNavigationWithChat();
+                showMessage('Login successful!', 'success');
+                showDashboard();
+            } else {
+                showMessage('Invalid email or password', 'error');
+            }
+        }
+
+        function logout() {
+            currentUser = null;
+            currentChatUser = null;
+            localStorage.removeItem('risenLightCurrentUser');
+            stopChatUpdates();
+            
+            // Hide chat interfaces
+            document.getElementById('adminChatInterface').classList.add('hidden');
+            document.getElementById('affiliateChatInterface').classList.add('hidden');
+            
+            updateNavigation();
+            showPage('home');
+            showMessage('Logged out successfully', 'success');
+        }
+
+        // Product Request Functions
+        function updateProductRequestSection() {
+            const productRequestSection = document.getElementById('productRequestSection');
+            const loginPrompt = document.getElementById('loginPrompt');
+            
+            if (currentUser) {
+                productRequestSection.classList.remove('hidden');
+                loginPrompt.classList.add('hidden');
+            } else {
+                productRequestSection.classList.add('hidden');
+                loginPrompt.classList.remove('hidden');
+            }
+        }
+
+        function requestProduct() {
+            if (!currentUser) {
+                showMessage('Please log in to request product', 'error');
+                return;
+            }
+
+            // Check if user already has a pending request
+            const existingRequest = productRequests.find(r => r.userId === currentUser.id && r.status === 'pending');
+            if (existingRequest) {
+                showMessage('You already have a pending product request', 'warning');
+                return;
+            }
+
+            // Check if user is already activated
+            if (currentUser.isActivated) {
+                showMessage('You have already purchased this product', 'info');
+                return;
+            }
+
+            const request = {
+                id: 'req-' + Date.now(),
+                userId: currentUser.id,
+                userName: currentUser.name,
+                userEmail: currentUser.email,
+                userCountry: currentUser.country,
+                productName: 'Risen Light Student Success Pack',
+                price: currentUser.country === 'Liberia' ? '1,000 LRD' : '400 GMD',
+                status: 'pending',
+                requestedAt: new Date().toISOString()
+            };
+
+            productRequests.push(request);
+            localStorage.setItem('risenLightProductRequests', JSON.stringify(productRequests));
+            
+            showMessage('Product request submitted! Admin will review and contact you.', 'success');
+        }
+
+        // Dashboard Functions
+        function updateDashboard() {
+            if (!currentUser) return;
+
+            if (currentUser.role === 'admin') {
+                updateAdminDashboard();
+            } else {
+                updateAffiliateDashboard();
+            }
+        }
+
+        function updateAffiliateDashboard() {
+            const purchaseRequiredMessage = document.getElementById('purchaseRequiredMessage');
+            const dashboardContent = document.getElementById('dashboardContent');
+            
+            if (!currentUser.isActivated) {
+                purchaseRequiredMessage.classList.remove('hidden');
+                dashboardContent.classList.add('hidden');
+                return;
+            }
+            
+            purchaseRequiredMessage.classList.add('hidden');
+            dashboardContent.classList.remove('hidden');
+
+            // Update rank badge and progress
+            updateRankDisplay();
+
+            // Update stats
+            const currency = currentUser.country === 'Liberia' ? 'LRD' : 'GMD';
+            document.getElementById('totalEarnings').textContent = `${currentUser.earnings} ${currency}`;
+            document.getElementById('totalReferrals').textContent = currentUser.referrals.length;
+            document.getElementById('walletBalance').textContent = `${currentUser.earnings} ${currency}`;
+            
+            // Update referral link
+            const referralLink = `${window.location.origin}${window.location.pathname}?ref=${currentUser.referralCode}`;
+            document.getElementById('referralLink').value = referralLink;
+            
+            // Update downlines
+            updateDownlineDisplay();
+        }
+
+        function updateRankDisplay() {
+            const currentRank = calculateUserRank(currentUser);
+            const rankInfo = getRankInfo(currentRank);
+            const progress = calculateRankProgress(currentUser);
+            
+            // Update rank badge
+            const rankBadge = document.getElementById('userRankBadge');
+            rankBadge.innerHTML = `
+                <div class="rank-badge ${rankInfo.color}">
+                    <span class="mr-2">${rankInfo.icon}</span>
+                    <span>${rankInfo.name}</span>
+                </div>
+            `;
+            rankBadge.classList.remove('hidden');
+            
+            // Update rank progress section
+            const progressContent = document.getElementById('rankProgressContent');
+            
+            if (progress.isMaxRank) {
+                progressContent.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">${rankInfo.icon}</div>
+                        <h4 class="text-xl font-semibold text-purple-600 mb-2">Congratulations!</h4>
+                        <p class="text-gray-600">You've reached the highest rank: <strong>${rankInfo.name}</strong></p>
+                        <p class="text-sm text-gray-500 mt-2">${rankInfo.description}</p>
+                    </div>
+                `;
+            } else {
+                const activeReferrals = progress.activeReferrals;
+                const earnings = progress.earnings;
+                const currency = currentUser.country === 'Liberia' ? 'LRD' : 'GMD';
+                
+                progressContent.innerHTML = `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm font-medium text-gray-700">Active Referrals</span>
+                                <span class="text-sm text-gray-500">${activeReferrals}/${progress.nextRank.minReferrals}</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="progress-bar" style="width: ${progress.referralProgress}%"></div>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-1">${Math.round(progress.referralProgress)}% complete</p>
+                        </div>
+                        
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm font-medium text-gray-700">Earnings</span>
+                                <span class="text-sm text-gray-500">${earnings}/${progress.nextRank.minEarnings} ${currency}</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="progress-bar" style="width: ${progress.earningsProgress}%"></div>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-1">${Math.round(progress.earningsProgress)}% complete</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 p-4 bg-blue-50 rounded-lg">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">${progress.nextRank.icon}</span>
+                            <div>
+                                <h4 class="font-semibold text-blue-800">Next Rank: ${progress.nextRank.name}</h4>
+                                <p class="text-sm text-blue-600">${progress.nextRank.description}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        function updateAdminDashboard() {
+            // Update admin stats
+            document.getElementById('adminTotalUsers').textContent = users.filter(u => u.role === 'affiliate').length;
+            document.getElementById('adminTotalSales').textContent = users.filter(u => u.isActivated).length;
+            document.getElementById('adminPendingRequests').textContent = productRequests.filter(r => r.status === 'pending').length;
+            document.getElementById('adminPendingWithdrawals').textContent = withdrawalRequests.filter(r => r.status === 'pending').length;
+            
+            // Update product requests
+            updateProductRequestsDisplay();
+            
+            // Update user list
+            updateUserListDisplay();
+            
+            // Update withdrawal requests
+            updateWithdrawalRequestsDisplay();
+        }
+
+        function updateProductRequestsDisplay() {
+            const container = document.getElementById('productRequests');
+            const pendingRequests = productRequests.filter(r => r.status === 'pending');
+            
+            if (pendingRequests.length === 0) {
+                container.innerHTML = '<p class="text-gray-500">No pending requests</p>';
+                return;
+            }
+            
+            container.innerHTML = pendingRequests.map(request => `
+                <div class="border border-gray-200 rounded-lg p-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="font-medium text-gray-900">${request.userName}</h4>
+                            <p class="text-sm text-gray-600">${request.userEmail}</p>
+                            <p class="text-sm text-gray-600">${request.userCountry} - ${request.price}</p>
+                            <p class="text-xs text-gray-500">Requested: ${new Date(request.requestedAt).toLocaleDateString()}</p>
+                        </div>
+                        <button onclick="confirmPurchase('${request.id}')" class="bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-green-700 transition-colors">
+                            Confirm Purchase
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function confirmPurchase(requestId) {
+            const request = productRequests.find(r => r.id === requestId);
+            if (!request) return;
+            
+            // Update request status
+            request.status = 'confirmed';
+            request.confirmedAt = new Date().toISOString();
+            
+            // Activate user
+            const user = users.find(u => u.id === request.userId);
+            if (user) {
+                user.isActivated = true;
+                
+                // Calculate and distribute commissions
+                distributeCommissions(user);
+            }
+            
+            // Save changes
+            localStorage.setItem('risenLightProductRequests', JSON.stringify(productRequests));
+            localStorage.setItem('risenLightUsers', JSON.stringify(users));
+            
+            showMessage('Purchase confirmed and user activated!', 'success');
+            updateAdminDashboard();
+        }
+
+        function distributeCommissions(newUser) {
+            const commissionRates = [0.3, 0.2, 0.1]; // 30%, 20%, 10% for levels 1, 2, 3
+            const productPrice = newUser.country === 'Liberia' ? 1000 : 400;
+            
+            let currentSponsor = users.find(u => u.id === newUser.sponsor);
+            let level = 0;
+            
+            while (currentSponsor && level < 3) {
+                if (currentSponsor.isActivated) {
+                    const commission = productPrice * commissionRates[level];
+                    currentSponsor.earnings += commission;
+                    break; // Give commission to first activated upline
+                }
+                
+                // Move to next level
+                currentSponsor = users.find(u => u.id === currentSponsor.sponsor);
+                level++;
+            }
+        }
+
+        function updateUserListDisplay() {
+            const container = document.getElementById('userList');
+            const affiliateUsers = users.filter(u => u.role === 'affiliate');
+            
+            if (affiliateUsers.length === 0) {
+                container.innerHTML = '<p class="text-gray-500">No users registered</p>';
+                return;
+            }
+            
+            container.innerHTML = affiliateUsers.map(user => {
+                const userRank = calculateUserRank(user);
+                const rankInfo = getRankInfo(userRank);
+                
+                return `
+                    <div class="border border-gray-200 rounded-lg p-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="flex items-center mb-2">
+                                    <h4 class="font-medium text-gray-900 mr-3">${user.name}</h4>
+                                    <span class="rank-badge ${rankInfo.color} text-xs">
+                                        <span class="mr-1">${rankInfo.icon}</span>
+                                        <span>${rankInfo.name}</span>
+                                    </span>
+                                </div>
+                                <p class="text-sm text-gray-600">${user.email}</p>
+                                <p class="text-sm text-gray-600">${user.country}</p>
+                                <p class="text-xs text-gray-500">Joined: ${new Date(user.createdAt).toLocaleDateString()}</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${user.isActivated ? 'bg-green-100 text-green-800' : 'bg-yellow-100 text-yellow-800'}">
+                                    ${user.isActivated ? 'Activated' : 'Pending'}
+                                </span>
+                                <p class="text-sm text-gray-600 mt-1">Earnings: ${user.earnings} ${user.country === 'Liberia' ? 'LRD' : 'GMD'}</p>
+                                <p class="text-sm text-gray-600">Referrals: ${user.referrals.length}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function updateWithdrawalRequestsDisplay() {
+            const container = document.getElementById('withdrawalRequests');
+            const pendingWithdrawals = withdrawalRequests.filter(r => r.status === 'pending');
+            
+            if (pendingWithdrawals.length === 0) {
+                container.innerHTML = '<p class="text-gray-500">No withdrawal requests</p>';
+                return;
+            }
+            
+            container.innerHTML = pendingWithdrawals.map(request => `
+                <div class="border border-gray-200 rounded-lg p-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="font-medium text-gray-900">${request.userName}</h4>
+                            <p class="text-sm text-gray-600">${request.userEmail}</p>
+                            <p class="text-sm text-gray-600">Amount: ${request.amount} ${request.currency}</p>
+                            <p class="text-xs text-gray-500">Requested: ${new Date(request.requestedAt).toLocaleDateString()}</p>
+                        </div>
+                        <div class="space-x-2">
+                            <button onclick="approveWithdrawal('${request.id}')" class="bg-green-600 text-white px-3 py-1 rounded text-sm hover:bg-green-700 transition-colors">
+                                Approve
+                            </button>
+                            <button onclick="rejectWithdrawal('${request.id}')" class="bg-red-600 text-white px-3 py-1 rounded text-sm hover:bg-red-700 transition-colors">
+                                Reject
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function updateDownlineDisplay() {
+            // This would show the actual downline structure
+            // For demo purposes, showing placeholder text
+            document.getElementById('level1Downlines').textContent = `${currentUser.referrals.length} direct referrals`;
+            document.getElementById('activeDownlines').textContent = currentUser.referrals.length;
+        }
+
+        // Utility Functions
+        function generateReferralCode() {
+            return 'RL' + Math.random().toString(36).substr(2, 6).toUpperCase();
+        }
+
+        function copyReferralLink() {
+            const referralLink = document.getElementById('referralLink');
+            referralLink.select();
+            document.execCommand('copy');
+            showMessage('Referral link copied to clipboard!', 'success');
+        }
+
+        function requestWithdrawal() {
+            const amount = parseFloat(document.getElementById('withdrawalAmount').value);
+            
+            if (!amount || amount <= 0) {
+                showMessage('Please enter a valid amount', 'error');
+                return;
+            }
+            
+            if (amount > currentUser.earnings) {
+                showMessage('Insufficient balance', 'error');
+                return;
+            }
+            
+            const request = {
+                id: 'wd-' + Date.now(),
+                userId: currentUser.id,
+                userName: currentUser.name,
+                userEmail: currentUser.email,
+                amount: amount,
+                currency: currentUser.country === 'Liberia' ? 'LRD' : 'GMD',
+                status: 'pending',
+                requestedAt: new Date().toISOString()
+            };
+            
+            withdrawalRequests.push(request);
+            localStorage.setItem('risenLightWithdrawalRequests', JSON.stringify(withdrawalRequests));
+            
+            document.getElementById('withdrawalAmount').value = '';
+            showMessage('Withdrawal request submitted!', 'success');
+        }
+
+        function approveWithdrawal(requestId) {
+            const request = withdrawalRequests.find(r => r.id === requestId);
+            if (!request) return;
+            
+            request.status = 'approved';
+            request.approvedAt = new Date().toISOString();
+            
+            // Deduct from user's earnings
+            const user = users.find(u => u.id === request.userId);
+            if (user) {
+                user.earnings -= request.amount;
+            }
+            
+            localStorage.setItem('risenLightWithdrawalRequests', JSON.stringify(withdrawalRequests));
+            localStorage.setItem('risenLightUsers', JSON.stringify(users));
+            
+            showMessage('Withdrawal approved!', 'success');
+            updateAdminDashboard();
+        }
+
+        function rejectWithdrawal(requestId) {
+            const request = withdrawalRequests.find(r => r.id === requestId);
+            if (!request) return;
+            
+            request.status = 'rejected';
+            request.rejectedAt = new Date().toISOString();
+            
+            localStorage.setItem('risenLightWithdrawalRequests', JSON.stringify(withdrawalRequests));
+            
+            showMessage('Withdrawal rejected!', 'success');
+            updateAdminDashboard();
+        }
+
+        function showMessage(message, type) {
+            const container = document.getElementById('messageContainer');
+            const messageDiv = document.createElement('div');
+            
+            const bgColor = {
+                'success': 'bg-green-500',
+                'error': 'bg-red-500',
+                'warning': 'bg-yellow-500',
+                'info': 'bg-blue-500'
+            }[type] || 'bg-gray-500';
+            
+            messageDiv.className = `${bgColor} text-white px-6 py-3 rounded-lg shadow-lg mb-4 transition-all duration-300`;
+            messageDiv.textContent = message;
+            
+            container.appendChild(messageDiv);
+            
+            setTimeout(() => {
+                messageDiv.remove();
+            }, 5000);
+        }
+
+        // Update product request section when user logs in/out
+        setInterval(updateProductRequestSection, 1000);
+
+        // Chat System Functions
+        function initializeChatSystem() {
+            if (currentUser) {
+                startChatUpdates();
+                updateUnreadMessagesBadge();
+            } else {
+                stopChatUpdates();
+            }
+        }
+
+        function startChatUpdates() {
+            if (chatUpdateInterval) clearInterval(chatUpdateInterval);
+            chatUpdateInterval = setInterval(() => {
+                updateUnreadMessagesBadge();
+                if (currentChatUser) {
+                    loadChatMessages();
+                }
+            }, 2000); // Check for new messages every 2 seconds
+        }
+
+        function stopChatUpdates() {
+            if (chatUpdateInterval) {
+                clearInterval(chatUpdateInterval);
+                chatUpdateInterval = null;
+            }
+        }
+
+        function toggleAdminChat() {
+            const chatInterface = document.getElementById('adminChatInterface');
+            const isHidden = chatInterface.classList.contains('hidden');
+            
+            if (isHidden) {
+                chatInterface.classList.remove('hidden');
+                loadAdminChatUsers();
+                updateUnreadMessagesBadge();
+            } else {
+                chatInterface.classList.add('hidden');
+                currentChatUser = null;
+            }
+        }
+
+        function toggleAffiliateChat() {
+            const chatInterface = document.getElementById('affiliateChatInterface');
+            const isHidden = chatInterface.classList.contains('hidden');
+            
+            if (isHidden) {
+                chatInterface.classList.remove('hidden');
+                currentChatUser = users.find(u => u.role === 'admin');
+                loadChatMessages();
+                markMessagesAsRead();
+                updateUnreadMessagesBadge();
+            } else {
+                chatInterface.classList.add('hidden');
+                currentChatUser = null;
+            }
+        }
+
+        function loadAdminChatUsers() {
+            const userList = document.getElementById('adminChatUserList');
+            const affiliateUsers = users.filter(u => u.role === 'affiliate');
+            
+            if (affiliateUsers.length === 0) {
+                userList.innerHTML = '<div class="p-3 text-center text-gray-500 text-sm">No affiliates registered</div>';
+                return;
+            }
+            
+            userList.innerHTML = affiliateUsers.map(user => {
+                const unreadCount = getUnreadMessagesCount(user.id, currentUser.id);
+                const lastMessage = getLastMessage(user.id, currentUser.id);
+                
+                return `
+                    <div onclick="selectChatUser('${user.id}')" class="p-3 border-b hover:bg-gray-50 cursor-pointer flex justify-between items-center">
+                        <div class="flex-1">
+                            <div class="font-medium text-sm">${user.name}</div>
+                            <div class="text-xs text-gray-500 truncate">${lastMessage ? lastMessage.message : 'No messages yet'}</div>
+                        </div>
+                        ${unreadCount > 0 ? `<span class="bg-red-500 text-white text-xs rounded-full px-2 py-1">${unreadCount}</span>` : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function selectChatUser(userId) {
+            currentChatUser = users.find(u => u.id === userId);
+            if (currentChatUser) {
+                document.getElementById('adminChatInput').classList.remove('hidden');
+                loadChatMessages();
+                markMessagesAsRead();
+                loadAdminChatUsers(); // Refresh to update unread counts
+            }
+        }
+
+        function loadChatMessages() {
+            if (!currentChatUser || !currentUser) return;
+            
+            const messagesContainer = currentUser.role === 'admin' ? 
+                document.getElementById('adminChatMessages') : 
+                document.getElementById('affiliateChatMessages');
+            
+            const conversation = getChatHistory(currentUser.id, currentChatUser.id);
+            
+            if (conversation.length === 0) {
+                messagesContainer.innerHTML = '<div class="text-center text-gray-500 text-sm">No messages yet. Start the conversation!</div>';
+                return;
+            }
+            
+            messagesContainer.innerHTML = conversation.map(msg => {
+                const isCurrentUser = msg.senderId === currentUser.id;
+                const sender = users.find(u => u.id === msg.senderId);
+                const senderName = sender ? sender.name : 'Unknown';
+                
+                return `
+                    <div class="mb-4 ${isCurrentUser ? 'text-right' : 'text-left'}">
+                        <div class="inline-block max-w-xs lg:max-w-md px-4 py-2 rounded-lg ${isCurrentUser ? 'bg-blue-600 text-white' : 'bg-white border'}">
+                            <div class="text-sm">${msg.message}</div>
+                            <div class="text-xs mt-1 ${isCurrentUser ? 'text-blue-100' : 'text-gray-500'}">
+                                ${isCurrentUser ? 'You' : senderName} • ${formatMessageTime(msg.timestamp)}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            // Auto-scroll to bottom
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function sendAdminMessage() {
+            if (!currentChatUser) return;
+            
+            const messageInput = document.getElementById('adminMessageInput');
+            const message = messageInput.value.trim();
+            
+            if (!message) return;
+            
+            sendMessage(currentUser.id, currentChatUser.id, message);
+            messageInput.value = '';
+            loadChatMessages();
+        }
+
+        function sendAffiliateMessage() {
+            const adminUser = users.find(u => u.role === 'admin');
+            if (!adminUser) return;
+            
+            const messageInput = document.getElementById('affiliateMessageInput');
+            const message = messageInput.value.trim();
+            
+            if (!message) return;
+            
+            sendMessage(currentUser.id, adminUser.id, message);
+            messageInput.value = '';
+            loadChatMessages();
+        }
+
+        function sendMessage(senderId, receiverId, message) {
+            const newMessage = {
+                id: 'msg-' + Date.now() + '-' + Math.random().toString(36).substr(2, 9),
+                senderId: senderId,
+                receiverId: receiverId,
+                message: message,
+                timestamp: new Date().toISOString(),
+                isRead: false
+            };
+            
+            chatMessages.push(newMessage);
+            localStorage.setItem('risenLightChatMessages', JSON.stringify(chatMessages));
+        }
+
+        function getChatHistory(user1Id, user2Id) {
+            return chatMessages
+                .filter(msg => 
+                    (msg.senderId === user1Id && msg.receiverId === user2Id) ||
+                    (msg.senderId === user2Id && msg.receiverId === user1Id)
+                )
+                .sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
+        }
+
+        function getUnreadMessagesCount(senderId, receiverId) {
+            return chatMessages.filter(msg => 
+                msg.senderId === senderId && 
+                msg.receiverId === receiverId && 
+                !msg.isRead
+            ).length;
+        }
+
+        function getLastMessage(user1Id, user2Id) {
+            const conversation = getChatHistory(user1Id, user2Id);
+            return conversation.length > 0 ? conversation[conversation.length - 1] : null;
+        }
+
+        function markMessagesAsRead() {
+            if (!currentChatUser || !currentUser) return;
+            
+            chatMessages.forEach(msg => {
+                if (msg.senderId === currentChatUser.id && msg.receiverId === currentUser.id) {
+                    msg.isRead = true;
+                }
+            });
+            
+            localStorage.setItem('risenLightChatMessages', JSON.stringify(chatMessages));
+        }
+
+        function updateUnreadMessagesBadge() {
+            if (!currentUser) return;
+            
+            if (currentUser.role === 'admin') {
+                // Count unread messages from all affiliates
+                const totalUnread = users
+                    .filter(u => u.role === 'affiliate')
+                    .reduce((total, user) => total + getUnreadMessagesCount(user.id, currentUser.id), 0);
+                
+                const badge = document.getElementById('adminUnreadBadge');
+                if (totalUnread > 0) {
+                    badge.textContent = totalUnread;
+                    badge.classList.remove('hidden');
+                } else {
+                    badge.classList.add('hidden');
+                }
+            } else {
+                // Count unread messages from admin
+                const adminUser = users.find(u => u.role === 'admin');
+                if (adminUser) {
+                    const unreadCount = getUnreadMessagesCount(adminUser.id, currentUser.id);
+                    const badge = document.getElementById('affiliateUnreadBadge');
+                    
+                    if (unreadCount > 0) {
+                        badge.textContent = unreadCount;
+                        badge.classList.remove('hidden');
+                    } else {
+                        badge.classList.add('hidden');
+                    }
+                }
+            }
+        }
+
+        function handleAdminChatKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendAdminMessage();
+            }
+        }
+
+        function handleAffiliateChatKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendAffiliateMessage();
+            }
+        }
+
+        function formatMessageTime(timestamp) {
+            const date = new Date(timestamp);
+            const now = new Date();
+            const diffInHours = (now - date) / (1000 * 60 * 60);
+            
+            if (diffInHours < 24) {
+                return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            } else if (diffInHours < 168) { // Less than a week
+                return date.toLocaleDateString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' });
+            } else {
+                return date.toLocaleDateString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+            }
+        }
+
+        // Search functionality for admin chat
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('adminChatSearch');
+            if (searchInput) {
+                searchInput.addEventListener('input', function() {
+                    const searchTerm = this.value.toLowerCase();
+                    const userItems = document.querySelectorAll('#adminChatUserList > div');
+                    
+                    userItems.forEach(item => {
+                        const userName = item.querySelector('.font-medium').textContent.toLowerCase();
+                        if (userName.includes(searchTerm)) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            }
+        });
+
+        // Initialize chat system when user logs in
+        function updateNavigationWithChat() {
+            updateNavigation();
+            initializeChatSystem();
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9717644bd3a8e911',t:'MTc1NTU4MjgxOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
